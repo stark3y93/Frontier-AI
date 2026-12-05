@@ -1,0 +1,12 @@
+{
+  "engine": "ollama",
+  "model": "qwen3:8b",
+  "context": 8192,
+  "context_auto": false,
+  "keep_alive": "5m",
+  "mode": "balanced",
+  "verifier_model": "",
+  "voice_model_path": "",
+  "semantic_memory_enabled": false,
+  "episodic_memory_enabled": false
+}

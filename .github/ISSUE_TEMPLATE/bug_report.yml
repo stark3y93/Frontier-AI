@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a reproducible defect in Frontier AI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets, private data, model logs containing personal information, or local file paths.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Include the expected and observed behavior.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Frontier version or commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and Python version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Prefer a minimal synthetic example.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized error output
+      description: Remove tokens, usernames, home directories and private data.

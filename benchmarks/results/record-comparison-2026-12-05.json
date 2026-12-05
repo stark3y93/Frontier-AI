@@ -1,0 +1,27 @@
+{
+  "schema": "frontier.public-benchmark-summary.v1",
+  "date": "2026-12-05",
+  "task_family": "three synthetic record comparison cases",
+  "model": "qwen3:8b",
+  "same_model_digest_across_compared_paths": true,
+  "results": {
+    "standalone_exact": "0/3",
+    "deterministic_tool_exact": "3/3",
+    "frontier_required_tool_workflow_exact": "3/3",
+    "standalone_median_seconds": 5.313,
+    "frontier_workflow_median_seconds": 6.265
+  },
+  "earlier_generated_skill": {
+    "baseline": "3/5",
+    "with_skill": "3/5",
+    "quality_delta": 0,
+    "promoted": false
+  },
+  "limitations": [
+    "Small synthetic task family; not a broad or standardized intelligence benchmark.",
+    "Observed medians do not establish speed or causality.",
+    "No general intelligence superiority claim is supported.",
+    "Raw local telemetry, model weights and original private run reports are not included."
+  ],
+  "reproduction": "See BENCHMARKS.md and tools/benchmark_record_holdout.py; requires separately configured Ollama and qwen3:8b."
+}
